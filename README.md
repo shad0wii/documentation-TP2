@@ -30,4 +30,13 @@ Le domaine multimédia que j'aime le moins est l'audio. Il est difficile pour mo
 **Game designer:** Ces métiers sont en constante évolution, et il est essentiel de se former régulièrement pour rester à jour avec les nouvelles technologies et les tendances du secteur.
 ## MON DEUXIÈME CHOIX DE CARRIÈRE
 **Producteur vidéo:** Crée et supervise le contenu vidéo pour Internet, y compris les montages.<
-## BRÈVE INTRODUCTION DU PROJET
+## IMAGES
+### CARTE MENTALE:
+<img width="500" height="500" alt="_carte_mentale drawio" src="https://github.com/user-attachments/assets/91451d30-c148-4aa2-97a4-c8bdf1b508df" />
+
+### DIAGRAMME DE FLUX:
+<img width="711" height="1051" alt="diagramme_de_flux drawio" src="https://github.com/user-attachments/assets/9e1e81e0-a06f-4d32-95ac-c22c69017780" />
+
+### MOODBOARD:
+<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/63b815da-65f3-49a8-b02c-82cea916661e" />
+
